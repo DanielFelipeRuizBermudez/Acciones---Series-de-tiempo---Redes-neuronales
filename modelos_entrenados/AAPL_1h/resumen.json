@@ -1,26 +1,26 @@
 {
   "ticker": "AAPL",
   "intervalo": "1h",
-  "entrenado_en": "2026-12-25 20:51",
+  "entrenado_en": "2026-12-28 23:03",
   "caracteristicas": [
     "log_ret"
   ],
-  "velas": 3829,
+  "velas": 3836,
   "tramos": {
     "entrenamiento": {
       "desde": "2024-10-11 15:30",
-      "hasta": "2026-04-30 14:30",
-      "velas": 2680
+      "hasta": "2026-05-01 12:30",
+      "velas": 2685
     },
     "validacion": {
-      "desde": "2026-04-30 15:30",
-      "hasta": "2026-08-27 14:30",
-      "velas": 574
+      "desde": "2026-05-01 13:30",
+      "hasta": "2026-08-28 13:30",
+      "velas": 575
     },
     "prueba": {
-      "desde": "2026-08-27 15:30",
-      "hasta": "2026-12-24 11:30",
-      "velas": 574
+      "desde": "2026-08-28 14:30",
+      "hasta": "2026-12-28 14:30",
+      "velas": 575
     }
   },
   "validacion_cruzada": {
@@ -29,25 +29,25 @@
       {
         "entrena_hasta": "2025-04-03 11:30",
         "valida_desde": "2025-04-03 12:30",
-        "valida_hasta": "2025-09-22 09:30"
+        "valida_hasta": "2025-09-22 11:30"
       },
       {
-        "entrena_hasta": "2025-09-22 09:30",
-        "valida_desde": "2025-09-22 10:30",
-        "valida_hasta": "2026-03-12 13:30"
+        "entrena_hasta": "2025-09-22 11:30",
+        "valida_desde": "2025-09-22 12:30",
+        "valida_hasta": "2026-03-13 10:30"
       },
       {
-        "entrena_hasta": "2026-03-12 13:30",
-        "valida_desde": "2026-03-12 14:30",
-        "valida_hasta": "2026-08-27 14:30"
+        "entrena_hasta": "2026-03-13 10:30",
+        "valida_desde": "2026-03-13 11:30",
+        "valida_hasta": "2026-08-28 13:30"
       }
     ]
   },
   "ar": {
     "p": 1,
-    "intercepto": 9.663246194913834e-05,
+    "intercepto": 0.00010103126347178594,
     "coeficientes": [
-      0.03023033339584495
+      0.030785057500069924
     ]
   },
   "arima": {
@@ -56,24 +56,24 @@
     "q": 0,
     "nombre": "ARIMA(0,1,0)",
     "escala": 100.0,
-    "constante": 0.009790867707777675,
+    "constante": 0.010253549073520114,
     "ar": [],
     "ma": [],
-    "sigma2": 0.46368919895963895,
-    "aic": 6739.727132378638,
-    "bic": 6751.903027487923,
+    "sigma2": 0.4638676948364842,
+    "aic": 6753.351649973247,
+    "bic": 6765.531228324826,
     "raices_ar": [],
     "raices_ma": [],
     "raices_casi_comunes": false,
     "coeficientes": [
       {
         "parametro": "const",
-        "estimacion": 0.009790867707777675,
-        "error_estandar": 0.011935496688887137,
-        "z": 0.8203150621200141,
-        "p_valor": 0.4120365220548148,
-        "ic_bajo": -0.013602705802441113,
-        "ic_alto": 0.03318444121799646,
+        "estimacion": 0.010253549073520114,
+        "error_estandar": 0.01192672105751921,
+        "z": 0.8597123236193872,
+        "p_valor": 0.38994763983878844,
+        "ic_bajo": -0.013122824199217537,
+        "ic_alto": 0.033629922346257765,
         "significativo": false
       }
     ],
@@ -93,57 +93,57 @@
       "ljung_box": [
         {
           "rezagos": 14,
-          "estadistico": 22.712823255065185,
-          "p_valor": 0.06510604692658704
+          "estadistico": 22.879849725596458,
+          "p_valor": 0.06225309734468072
         },
         {
           "rezagos": 21,
-          "estadistico": 58.14691094393846,
-          "p_valor": 2.426084550605914e-05
+          "estadistico": 58.40983480569093,
+          "p_valor": 2.216118257101754e-05
         }
       ],
       "jarque_bera": {
-        "estadistico": 125101.19169113714,
+        "estadistico": 124733.00017805639,
         "p_valor": 0.0,
-        "asimetria": -1.328371056481359,
-        "curtosis": 33.25469916181663
+        "asimetria": -1.3228711600453795,
+        "curtosis": 33.18274687565266
       }
     },
     "integracion": [
       {
         "d": 0,
         "serie": "ln(precio)",
-        "estadistico": -1.0287030896999412,
-        "p_valor": 0.7426521076543398,
+        "estadistico": -0.961170680722938,
+        "p_valor": 0.7671617515314373,
         "rezagos": 20,
-        "n": 3234,
-        "critico_5": -2.862434128955772,
+        "n": 3240,
+        "critico_5": -2.8624324724087438,
         "estacionaria": false
       },
       {
         "d": 1,
         "serie": "Δ ln(precio) = log-retorno",
-        "estadistico": -13.164304250850934,
-        "p_valor": 1.2883435124964436e-24,
+        "estadistico": -13.15774456165007,
+        "p_valor": 1.3265556353118988e-24,
         "rezagos": 19,
-        "n": 3234,
-        "critico_5": -2.862434128955772,
+        "n": 3240,
+        "critico_5": -2.8624324724087438,
         "estacionaria": true
       }
     ]
   },
   "redes": {
     "rnn": {
-      "ventana": 14,
-      "unidades": 64,
-      "capas": 1,
+      "ventana": 7,
+      "unidades": 32,
+      "capas": 2,
       "dropout": 0.2,
-      "tasa": 0.01,
-      "rmse_cv_pct": 0.6808848163643135,
-      "desv_pliegues_pct": 0.11489122223456015,
-      "epocas_promedio": 13.333333333333334,
-      "parametros": 4289,
-      "epocas_finales": 13,
+      "tasa": 0.1,
+      "rmse_cv_pct": 0.6801803618498196,
+      "desv_pliegues_pct": 0.11908608617083814,
+      "epocas_promedio": 17.0,
+      "parametros": 3201,
+      "epocas_finales": 17,
       "optimizador": "SGD"
     },
     "lstm": {
@@ -151,12 +151,12 @@
       "unidades": 64,
       "capas": 1,
       "dropout": 0.2,
-      "tasa": 0.01,
-      "rmse_cv_pct": 0.6792753900512722,
-      "desv_pliegues_pct": 0.11512030297902724,
-      "epocas_promedio": 6.333333333333333,
+      "tasa": 0.05,
+      "rmse_cv_pct": 0.6789228047218953,
+      "desv_pliegues_pct": 0.11526435355734192,
+      "epocas_promedio": 7.666666666666667,
       "parametros": 16961,
-      "epocas_finales": 6,
+      "epocas_finales": 8,
       "optimizador": "SGD"
     }
   },
@@ -165,11 +165,11 @@
     "filtros": 32,
     "tasa": 0.01,
     "dropout": 0.2,
-    "perdida_cv": 0.6914169788360596,
-    "desv_pliegues": 0.0024736493043870746,
-    "acierto_cv_pct": 51.49651567141215,
-    "epocas_promedio": 14.666666666666666,
-    "epocas_finales": 15,
+    "perdida_cv": 0.6920979619026184,
+    "desv_pliegues": 0.001690807611102169,
+    "acierto_cv_pct": 51.53374274571737,
+    "epocas_promedio": 12.666666666666666,
+    "epocas_finales": 13,
     "optimizador": "SGD",
     "alto": 40,
     "ancho_vela": 4
