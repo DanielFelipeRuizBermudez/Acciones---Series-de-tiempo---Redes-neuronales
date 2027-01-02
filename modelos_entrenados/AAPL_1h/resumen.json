@@ -1,7 +1,7 @@
 {
   "ticker": "AAPL",
   "intervalo": "1h",
-  "entrenado_en": "2026-12-31 21:13",
+  "entrenado_en": "2027-01-01 21:16",
   "caracteristicas": [
     "log_ret"
   ],
